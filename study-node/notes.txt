@@ -5,3 +5,21 @@
 
     1. Demo query and path parameter -> 
     2. Static file serving ->
+
+
+
+    H/W 
+
+    fetching a single product 
+    fetching multiple products 
+    fetching a category of product that is singular
+    deleting a product 
+    applyng filters of color, height over multiple products 
+    creating a new product (assume the body - but do share the body)
+
+
+    body return -> StatusCode -> 
+       
+        {
+
+        }
