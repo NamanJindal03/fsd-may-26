@@ -2,3 +2,6 @@
 
     Promises -> left 
     Path module -> 
+
+    1. Demo query and path parameter -> 
+    2. Static file serving ->
