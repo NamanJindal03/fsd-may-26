@@ -17,9 +17,144 @@
     applyng filters of color, height over multiple products 
     creating a new product (assume the body - but do share the body)
 
+    Ecomm-> 
+
+    GET domain/product/product-name. -> domain/products/unique-id
+        good answer -> 
+
+    Ecomm -> product -> products can be similar -> 
+        Alexa -> 
+        domain/products/alexa -> how we would handle this situation?
+
+        1. Database id -> 
+            creating a product -> 
+            that product is evenutally stored in a database -> 
+            and agianst that product we will get id -> 
+
+        2. slug -> ??? -> human-readable sort of id 
+
+    CMS Amazon-> 
+        product -> upload -> amazon -> unique slug -> 
+            iphone-16-nj-blue-red-32gb -> 
+            validate -> do we have a conflict? accept -> 
+
+        domain/products/iphone-16-nj-blue-red-32gb  -> 
+            slug -> id -> 
+                database -> information -> 
+
+    
+
+    GET domain/products 
+
+    GET domain/products/category/:category-slug
+
+    DELETE domain/product/unique-id
+    DELETE domain/products/multiple-ids
+
+    GET domain/products?color=blue&height=18cm
+
+    Subhead 
+        /products and /product 
+            -> multiple routes 
+
+        /order 
+            -> multiple routes 
+
+        /order-history 
+            -> multiple routes 
+
+        /payment 
+            -> multiple routes 
+
+        /profile 
+            -> multiple routes 
+
+    main -> index.js -> 
+        if(req.url == 'products') 
+            -> enter the file responsible for products 
+
+        if(req.url == 'order') 
+            -> enter the file responsible for orders 
+
+
+
+
+
 
     body return -> StatusCode -> 
        
         {
 
         }
+
+
+    creating a new product (assume the body - but do share the body)
+
+        POST domain/product 
+        
+        {
+            Name: abc;
+            Weight: xx;
+            Height: **;
+            Color: red;
+            description: 
+            qty: 
+            variants: 
+            images: ['', ''];
+            slug: ;
+        }
+        Header -> 
+            cookies -> token (JWT (person identifier )) -> identify who created this 
+
+    create product -> initiate??? 
+        Frontend??
+
+    id -> frontend? ya backend??
+        Backend -> 
+    
+    Frontend cannot play upon id -> 
+
+
+    Domain-> 
+        SSL certificate -> you buy from me ->
+
+        OpenSSL -> 
+            certificate generate -> domain -> SSL check pass -> keygen 
+
+            commands -> 
+                upload -> 
+
+        
+
+revise -> BE
+    domain/product -> 
+        changes -> 
+
+    domain/v2/product -> 
+
+        old serving -> 
+
+    android -> 
+        new application???
+
+            update? 
+        Force -> update -> 
+            forced -> transition updates -> 
+
+        DAU -> daily active users -> 
+
+    new update -> 
+        30% ghar ke bahar -> 
+            20mb -> 
+    
+    i am not updating -> 
+            Informal flow -> 
+
+        popup -> update -> 
+            close -> access -> 
+
+    Web -> it does not matter -> 
+        they will seee a new version -> 
+        olf version -> 
+                \
+                applcoiation
