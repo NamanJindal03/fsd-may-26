@@ -158,3 +158,24 @@ revise -> BE
         olf version -> 
                 \
                 applcoiation
+
+
+CLI Applications with Node
+    CLI -> 
+        git -> 
+        linux commands -> 
+            flag???
+        
+        git commit -m 
+        npm init -y
+
+    node -> cli based application -> 
+
+        code -> no UI exists rather ->??? 
+            terminal execute -> 
+
+    
+Calculaor -> 
+    commands -> codebase 
+        node add 3 5
+            8 

@@ -6,9 +6,15 @@
   "main": "index.js",
   "scripts": {
     "dev": "node --watch server/index.js ",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "script1": "npx tsx index.ts  platform english website-name staging"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  }
 }
