@@ -179,3 +179,12 @@ Calculaor ->
     commands -> codebase 
         node add 3 5
             8 
+
+
+
+Topics that we intentionally skipped 
+1. Nosql vs Sql
+2. Mysql -> exploration -> 
+    create | queries | workbench dekh ->
+
+how i am typing right now I am doing somtjing okay
