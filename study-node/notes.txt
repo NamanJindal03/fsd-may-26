@@ -188,3 +188,8 @@ Topics that we intentionally skipped
     create | queries | workbench dekh ->
 
 how i am typing right now I am doing somtjing okay
+
+SELECT name, email FROM users 
+
+
+WHERE role = 'admin' AND is_active = TRUE;
