@@ -193,3 +193,29 @@ SELECT name, email FROM users
 
 
 WHERE role = 'admin' AND is_active = TRUE;
+
+Error Code: 1175. You are using safe update mode and you tried to update a table without a WHERE that uses a KEY column.  To disable safe mode, toggle the option in Preferences -> SQL Editor and reconnect.
+
+
+database create, delete, sjpw
+tables create, delete, show 
+read -> select * 
+selective read -> 
+
+querying -> where clasue and within that use case of AND 
+Update -> SET 
+
+Error Code: 1364. Field 'name' doesn't have a default value
+
+
+update -> it updates an entry within a table 
+
+whereas Alter -> changes the structure of the table 
+
+create -> 
+    name , email 
+
+    name, email, role 
+
+Alter -> data type ->   
+    
