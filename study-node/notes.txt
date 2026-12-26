@@ -219,3 +219,30 @@ create ->
 
 Alter -> data type ->   
     
+
+Error Code: 1054. Unknown column 'numeration' in 'where clause'
+
+Error Code: 1064. You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.name on users3.name' at line 1
+
+
+Error Code: 1064. You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '= users3.name' at line 3
+
+
+Error Code: 1054. Unknown column 'users.name' in 'field list'
+
+
+FROM -> WHERE -> SELECT 
+
+Error Code: 1064. You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'NOT NULL' at line 2
+
+Error Code: 3819. Check constraint 'posts_chk_1' is violated.
+
+0 row(s) affected
+
+
+Error Code: 1046. No database selected Select the default DB to be used by double-clicking its name in the SCHEMAS list in the sidebar.
+
+Error Code: 1064. You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'LIKE '%@%'' at line 1
+
+
+Error Code: 1055. Expression #1 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'mysql_test.orders.id' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
